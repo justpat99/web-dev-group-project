@@ -1,4 +1,12 @@
-# Friendfy
+# Wed Development Group Project - Friendfy
+
+This project was developed as part of a group assignment for a Web Development course.
+
+## My contributions
+- Database design
+- System planning
+- Supporting frontend development
+- Supporting backend development
 
 ### Download file from [GitHub](https://github.com/MUICT-Class/672-projectphase2-sec1_group10)
 1. Download `ZIP` file
